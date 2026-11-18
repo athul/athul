@@ -15,11 +15,11 @@
 **📝 Latest Blog Posts**
 
 <!-- BLOG-POST-LIST:START -->
+- [Glorious Burden](https://blog.athulcyriac.in/blog/hobbies/)
 - [Yearly Review - 2025](https://blog.athulcyriac.in/blog/2025/)
 - [Hacking with Knives and Spoons](https://blog.athulcyriac.in/blog/cooking/)
 - [Yearly Review 2024](https://blog.athulcyriac.in/blog/2024/)
 - [Python + Nix Flakes + Containers](https://blog.athulcyriac.in/blog/docker-nix-python/)
-- [Yearly Review 2023](https://blog.athulcyriac.in/blog/2023/)
 <!-- BLOG-POST-LIST:END -->
 
 -------
